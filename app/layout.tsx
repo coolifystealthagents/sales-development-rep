@@ -3,6 +3,7 @@ import Script from 'next/script';
 import { Header, Footer } from '@/components/SiteChrome';
 import { site } from '@/lib/site';
 import './globals.css';
+import './work-sample.css';
 import "./site-chrome-fixes.css";
 
 export const metadata: Metadata = { metadataBase: new URL(`https://${site.domain}`), title: { default: `${site.name} | Specialist sales development support`, template: `%s | ${site.name}` }, description: site.heroBody, icons: { icon: '/logo.svg', shortcut: '/logo.svg', apple: '/logo.svg' }, openGraph: { type: 'website', siteName: site.name, images: ['/hero.png'] }, alternates: { canonical: '/' } };
