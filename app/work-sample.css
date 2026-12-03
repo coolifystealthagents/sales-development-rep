@@ -19,3 +19,11 @@ main .work-sample h2,main .scope-index h2 {font-family:inherit;color:var(--ink);
 .work-sample .aging dl>div{grid-template-columns:85px 1fr}
 .work-sample .aging dd{display:flex;align-items:center;justify-content:space-between;gap:4px;background:transparent;overflow:visible}
 .work-sample .aging dd span{flex:none}.work-sample .aging dd i{border-radius:3px}
+@media (max-width: 600px) {
+  .work-sample .pipeline { grid-template-columns: 1fr; }
+  .work-sample .pipeline li { display: grid; grid-template-columns: 5.5rem 1fr; column-gap: 12px; padding: 12px; border-top: 0; border-left: 4px solid #d8a900; }
+  .work-sample .pipeline li:nth-child(2) { border-color: #ff7348; }
+  .work-sample .pipeline li:last-child { border-color: #d4e4a2; }
+  .work-sample .pipeline b { margin: 0; }
+  .work-sample .pipeline li span { grid-column: 2; }
+}
