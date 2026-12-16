@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/sdr-outsourcing.before.md",
+  "before_sha256": "0132f2bb723fa58cbe12db4bd1df9bba60f64ba49de4d3fa6e5bd2d2edcefb43",
+  "audit_path": "publishing/humanizer/sdr-outsourcing.audit.md",
+  "final_sha256": "5fe18264cde19ab4c52e1d1ad473f66148d4d8b4301ddfc57f5d367432c98842",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "SDR Outsourcing",
+    "What Is SDR Outsourcing and Why It Matters",
+    "Benefits and Challenges of Outsourcing SDR Functions",
+    "Criteria for Choosing an Outsourced SDR Provider",
+    "Top Outsourced SDR Companies to Consider",
+    "Best Practices for Managing Outsourced SDR Teams",
+    "Common Questions About SDR Outsourcing",
+    "What does an outsourced SDR team do?",
+    "Is SDR outsourcing right for a small team?",
+    "How do you measure an outsourced SDR team?",
+    "How do you keep brand voice strong with outsourced reps?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
