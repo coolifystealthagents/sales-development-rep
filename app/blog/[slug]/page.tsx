@@ -113,8 +113,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <article className="prose">
           <ArticleBanner position="top" />
           {post.sections.map((section, index) => (
-            <section key={section.heading} id={idFor(section.heading)}>
-              <h2>{section.heading}</h2>
+            <section key={section.heading}>
+              <h2 id={idFor(section.heading)}>{section.heading}</h2>
               {section.paragraphs.map(paragraph => <p key={paragraph}>{renderInline(paragraph)}</p>)}
               {section.subsections?.map(subsection => (
                 <div key={subsection.heading} className="prose-subsection">
@@ -125,8 +125,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               {index === 2 && <ArticleBanner position="middle" />}
             </section>
           ))}
-          <section id={idFor(faqHeading)}>
-            <h2>{faqHeading}</h2>
+          <section>
+            <h2 id={idFor(faqHeading)}>{faqHeading}</h2>
             {post.faq.map(item => (
               <div key={item.q} className="faq-item">
                 <h3 id={idFor(item.q)}>{item.q}</h3>

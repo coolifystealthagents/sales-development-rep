@@ -18,3 +18,7 @@ Ran humanizer_gate.metrics on the final reviewed markdown: 1280 words, 123 sente
 ## Preservation note
 
 No facts, figures, source links, contact link, or required FAQ questions were removed or invented. The only factual correction was aligning the training-duration sentence with the verified BLS OOH wording.
+
+## Revision recheck (2026-12-16)
+
+Rendering-only repair for audit-feedback.json commit ab59598e7e1ce4d3068098c325640cd7aa33505e. No article sentences, headings, links, FAQ items or facts changed; publishing/humanizer/sales-development-reps.reviewed.md and its final_sha256 def82806238999456571162da540d95393f8b9342d14c9768c12c7c28b35741b are unchanged. Re-ran humanizer_gate.review_errors on reviewed.md and lib/december15-blog.ts: both return []. Metrics remain 1280 words, 123 sentences, average 10.41 words, estimated grade 3.86, 0 sentences over 25 words. The fix moves heading anchor ids onto the H2 elements for the desktop ToC audit and renders the mobile ToC as a native details/nav disclosure so mobile rendered ToC checks can resolve the six section headings.
