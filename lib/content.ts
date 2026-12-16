@@ -1,6 +1,7 @@
 import { site } from './site';
 import type { BlogPost, ResearchPost } from './types';
 import { december15BlogPosts } from './december15-blog';
+import { december16BlogPosts } from './december16-blog';
 import { november11BlogPosts } from './november11-blog';
 import { november10BlogPosts } from './november10-blog';
 import { november09BlogPosts } from './november09-blog';
@@ -85,7 +86,7 @@ const existingResearchPosts: ResearchPost[] = [
 
 ];
 
-export const blogPosts: BlogPost[] = [...december15BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november12BlogPosts, ...november16BlogPosts, ...november17BlogPosts, ...november18BlogPosts, ...november19BlogPosts, ...november20BlogPosts, ...november23BlogPosts, ...november22BlogPosts, ...november21BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november01BlogPosts, ...november02BlogBatch, ...october28BlogBatch, ...october27BlogBatch, ...october26BlogBatch, ...october25BlogBatch, ...october22BlogBatch, ...october13BlogPosts, ...october12BlogPosts, ...existingBlogPosts];
+export const blogPosts: BlogPost[] = [...december16BlogPosts, ...december15BlogPosts, ...november11BlogPosts, ...november10BlogPosts, ...november09BlogPosts, ...november12BlogPosts, ...november16BlogPosts, ...november17BlogPosts, ...november18BlogPosts, ...november19BlogPosts, ...november20BlogPosts, ...november23BlogPosts, ...november22BlogPosts, ...november21BlogPosts, ...november08BlogPosts, ...november07BlogPosts, ...november06BlogPosts, ...november05BlogPosts, ...november04BlogPosts, ...november03BlogPosts, ...november01BlogPosts, ...november02BlogBatch, ...october28BlogBatch, ...october27BlogBatch, ...october26BlogBatch, ...october25BlogBatch, ...october22BlogBatch, ...october13BlogPosts, ...october12BlogPosts, ...existingBlogPosts];
 export const researchPosts: ResearchPost[] = [...november11ResearchPosts, ...november10ResearchPosts, ...november09ResearchPosts, ...november12ResearchPosts, ...november16ResearchPosts, ...november17ResearchPosts, ...november18ResearchPosts, ...november19ResearchPosts, ...november20ResearchPosts, ...november23ResearchPosts, ...november22ResearchPosts, ...november21ResearchPosts, ...november08ResearchPosts, ...november07ResearchPosts, ...november06ResearchPosts, ...november05ResearchPosts, ...november04ResearchPosts, ...november03ResearchPosts, ...november01ResearchPosts, ...november02ResearchBatch, ...october28ResearchBatch, ...october27ResearchBatch, ...october26ResearchBatch, ...october25ResearchBatch, ...october22ResearchBatch, ...october13ResearchPosts, ...october12ResearchPosts, ...existingResearchPosts];
 
 export const nav = [

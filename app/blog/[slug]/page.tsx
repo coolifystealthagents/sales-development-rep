@@ -39,6 +39,27 @@ function renderInline(text: string): ReactNode[] {
   return nodes;
 }
 
+function renderTable(block: string): ReactNode {
+  const lines = block.trim().split('\n').map(line => line.trim()).filter(Boolean);
+  const cells = (line: string) => line.replace(/^\|/, '').replace(/\|$/, '').split('|').map(cell => cell.trim());
+  const headers = cells(lines[0] ?? '');
+  const rows = lines.slice(2).map(cells);
+  return (
+    <div className="article-table-wrap">
+      <table>
+        <thead>
+          <tr>{headers.map((header, index) => <th key={index} scope="col">{renderInline(header)}</th>)}</tr>
+        </thead>
+        <tbody>
+          {rows.map((row, rowIndex) => (
+            <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{renderInline(cell)}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 const articleBanners = {
   top: {
     eyebrow: 'Start with a clear handoff',
@@ -115,7 +136,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           {post.sections.map((section, index) => (
             <section key={section.heading}>
               <h2 id={idFor(section.heading)}>{section.heading}</h2>
-              {section.paragraphs.map(paragraph => <p key={paragraph}>{renderInline(paragraph)}</p>)}
+              {section.paragraphs.map(paragraph => paragraph.trim().startsWith('|')
+                ? <div key={paragraph.slice(0, 40)}>{renderTable(paragraph)}</div>
+                : <p key={paragraph}>{renderInline(paragraph)}</p>)}
               {section.subsections?.map(subsection => (
                 <div key={subsection.heading} className="prose-subsection">
                   <h3 id={idFor(subsection.heading)}>{subsection.heading}</h3>
