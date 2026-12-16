@@ -120,3 +120,9 @@
   .article-page .article-banner .article-banner-cta{width:100%;justify-content:center}
   .article-page .prose h2{font-size:clamp(1.7rem,8vw,2.15rem)}
 }
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="salesdevelopmentrep.com/blog"],[href$="salesdevelopmentrep.com/blog"],[href$="salesdevelopmentrep.com/blog/"])) body main DIV.article-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
+html:root:has(link[rel="canonical"]:is([href$="salesdevelopmentrep.com/"],[href$="salesdevelopmentrep.com"],[href$="salesdevelopmentrep.com/"])) body main DIV.article-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
+}
+
