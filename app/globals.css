@@ -72,3 +72,51 @@
   .article-sidebar{grid-column:1;grid-row:3;width:100%;min-width:0;max-height:none}
   .sidebar-scroll{max-height:none;overflow:visible}
 }
+
+/* 2026-12-15 owner article layout: split hero, full-height white ToC rail, body CTA banners */
+.article-page .article-hero{width:100%;max-width:1440px;margin-inline:auto;padding:clamp(2rem,3.5vw,3.25rem) clamp(1.25rem,4vw,3rem);grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.article-page .article-hero h1{font-size:clamp(2.6rem,4.4vw,4.4rem);line-height:.98;max-width:14ch}
+.article-page .article-hero .article-thumbnail{width:100%;max-width:540px;height:auto;justify-self:end;border:1px solid var(--ink);border-radius:6px}
+.article-page .content-wrap.article-layout{width:100%;max-width:1440px;margin-inline:auto;padding:clamp(1.75rem,3vw,2.75rem) clamp(1.25rem,4vw,3rem) clamp(3.5rem,5vw,5rem);grid-template-columns:minmax(0,1fr) 320px;gap:clamp(1.5rem,3vw,2.5rem);align-items:start}
+.article-page .prose{min-width:0;font-size:1.06rem}
+.article-page .prose p{margin:0 0 1.05em;line-height:1.72}
+.article-page .prose h2{font-size:clamp(1.9rem,3vw,2.8rem);line-height:1.05;margin:1.5em 0 .7em}
+.article-page .prose>section:first-of-type h2{margin-top:.4em}
+.article-page .prose h3{font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.15;letter-spacing:-.02em;margin:1.8rem 0 .6rem}
+.article-page .prose-subsection{margin-top:1.2rem}
+.article-page .faq-item{padding:.35rem 0 .7rem;border-bottom:1px solid var(--rule)}
+.article-page .faq-item:last-child{border-bottom:0}
+.article-page .article-banner{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;margin:0 0 2.2rem;padding:1.15rem 1.25rem;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:8px}
+.article-page .article-banner-panel{min-width:0}
+.article-page .article-banner-eyebrow{display:block;margin:0 0 .3rem;color:var(--accent);font-size:.68rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.article-page .article-banner h3{margin:0 0 .3rem;color:#fff;font-family:var(--display),Arial Black,sans-serif;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.08;letter-spacing:-.02em}
+.article-page .article-banner p{max-width:62ch;margin:0;color:#ece6dc;font-size:.9rem;line-height:1.45}
+.article-page .article-banner .article-banner-cta{flex:0 0 auto;min-height:44px;padding:.8rem 1.05rem;background:var(--accent);border-color:var(--accent);color:var(--ink);text-decoration:none}
+.article-page .article-sidebar{position:sticky;top:calc(var(--header) + 12px);height:calc(100dvh - var(--header) - 24px);max-height:none;overflow:hidden;border:1px solid #d9cfc0;border-left:1px solid #d9cfc0;border-radius:8px;background:#f7efe2;color:var(--ink)}
+.article-page .sidebar-scroll{display:flex;flex-direction:column;gap:12px;height:100%;max-height:none;overflow-y:auto;padding:12px}
+.article-page .sidebar-toc-card{padding:.75rem .8rem;background:#fff;border:1px solid #d8cfc2;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.article-page .sidebar-toc-card .eyebrow{margin:0 0 .45rem;color:var(--primary);font-size:.64rem;letter-spacing:.14em}
+.article-page .sidebar-scroll .toc{display:flex;flex-direction:column;gap:1px}
+.article-page .sidebar-scroll .toc a{padding:.38rem .5rem;border-left:2px solid transparent;border-radius:4px;color:var(--ink);font-size:.79rem;line-height:1.25;text-decoration:none}
+.article-page .sidebar-scroll .toc a:hover,.article-page .sidebar-scroll .toc a:focus-visible,.article-page .sidebar-scroll .toc a.active{background:#f4ebdd;border-color:var(--primary);color:var(--primary)}
+.article-page .sidebar-support{margin-top:0;padding:.8rem .85rem;border:1px solid #e1d6c6;border-radius:8px;background:#f1e4d0}
+.article-page .sidebar-support .eyebrow{margin:0 0 .35rem;color:var(--primary);font-size:.62rem;letter-spacing:.13em}
+.article-page .sidebar-support h3{font-family:var(--body),Arial,sans-serif;font-size:.96rem;line-height:1.22;letter-spacing:0;margin:0 0 .4rem}
+.article-page .sidebar-support p{font-size:.82rem;line-height:1.42;margin:0 0 .65rem}
+.article-page .sidebar-cta-button{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:44px;padding:.72rem .85rem;background:var(--primary);border:1px solid var(--primary);border-radius:4px;color:#fff;font-size:.82rem;font-weight:900;line-height:1;text-decoration:none}
+.article-page .sidebar-related-link{display:inline-block;margin-top:.5rem;color:var(--ink);font-size:.76rem;font-weight:800;text-decoration:underline}
+@media(max-width:900px){
+  .article-page .article-hero{grid-template-columns:minmax(0,1fr);padding:clamp(2rem,5vw,3rem) 5vw;gap:1.5rem}
+  .article-page .article-hero .article-thumbnail{justify-self:start;max-width:100%}
+  .article-page .content-wrap.article-layout{grid-template-columns:minmax(0,1fr);padding:1.5rem 5vw 3.5rem}
+  .article-page .article-sidebar{position:static;top:auto;height:auto;max-height:none;width:100%;min-width:0;overflow:visible;grid-column:1;grid-row:3}
+  .article-page .sidebar-scroll{height:auto;max-height:none;overflow:visible}
+  .article-page .mobile-toc{grid-column:1;grid-row:1}
+  .article-page .article-layout>.prose{grid-column:1;grid-row:2}
+}
+@media(max-width:600px){
+  .article-page .article-hero h1{font-size:clamp(2.25rem,10vw,2.85rem);overflow-wrap:anywhere}
+  .article-page .article-banner{flex-direction:column;align-items:flex-start;gap:.9rem;padding:1rem}
+  .article-page .article-banner .article-banner-cta{width:100%;justify-content:center}
+  .article-page .prose h2{font-size:clamp(1.7rem,8vw,2.15rem)}
+}

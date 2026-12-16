@@ -1,0 +1,35 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/sales-development-reps.before.md",
+  "before_sha256": "1dcda906001b8b3c21f179d8c4e08dbe35f463d300645b6fa95da456047bae24",
+  "audit_path": "publishing/humanizer/sales-development-reps.audit.md",
+  "final_sha256": "def82806238999456571162da540d95393f8b9342d14c9768c12c7c28b35741b",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Sales Development Reps",
+    "Role and Responsibilities of Sales Development Representatives",
+    "What an SDR Does All Day",
+    "Where SDRs Fit on a Sales Team",
+    "A Simple Day in the Role",
+    "Why the Role Matters",
+    "Current Job Market Trends for SDRs",
+    "Skills and Qualifications Required",
+    "Career Growth Opportunities in Sales Development",
+    "Tips for Success as an SDR",
+    "Common SDR Interview Questions",
+    "How do you handle rejection?",
+    "Why do you want to work in sales?",
+    "Walk me through a cold call.",
+    "How do you research a prospect?",
+    "How do you stay organized?",
+    "How would you explain our product to a buyer?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
