@@ -142,7 +142,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               {section.subsections?.map(subsection => (
                 <div key={subsection.heading} className="prose-subsection">
                   <h3 id={idFor(subsection.heading)}>{subsection.heading}</h3>
-                  {subsection.paragraphs.map(paragraph => <p key={paragraph}>{renderInline(paragraph)}</p>)}
+                  {subsection.paragraphs.map(paragraph => paragraph.trim().startsWith('|')
+                    ? <div key={paragraph.slice(0, 40)}>{renderTable(paragraph)}</div>
+                    : <p key={paragraph}>{renderInline(paragraph)}</p>)}
                 </div>
               ))}
               {index === 2 && <ArticleBanner position="middle" />}
