@@ -1,0 +1,143 @@
+[
+  {
+    "name": "Prospect research",
+    "items": [
+      {
+        "path": "/services/prospect-research",
+        "title": "Prospect research",
+        "description": "Build prospect research records from approved targeting criteria.",
+        "image": "/service-overview/5f4732402f73.webp"
+      },
+      {
+        "path": "/services/list-building-enrichment",
+        "title": "List building and enrichment",
+        "description": "Prepare and enrich contact lists using defined customer-profile requirements.",
+        "image": "/service-overview/dc37f84fa3db.webp"
+      },
+      {
+        "path": "/services/outsourced-competitive-intelligence-research-services",
+        "title": "Competitive Intelligence Research for Sales Prospecting Teams",
+        "description": "Compile public competitor information and pricing-page observations.",
+        "image": "/service-overview/b87c7648fe9e.webp"
+      },
+      {
+        "path": "/services/contact-verification",
+        "title": "B2B Contact and Email Verification Service",
+        "description": "Check approved contact fields and flag invalid or incomplete records.",
+        "image": "/service-overview/46cd30df17ed.webp"
+      }
+    ]
+  },
+  {
+    "name": "Outreach & follow-up",
+    "items": [
+      {
+        "path": "/services/outreach-operations",
+        "title": "Outreach operations support",
+        "description": "Coordinate outreach campaign setup, approved lists and status tracking.",
+        "image": "/service-overview/c0b1da74bf77.webp"
+      },
+      {
+        "path": "/services/lead-qualification-and-quality-control",
+        "title": "Lead and Appointment Quality Control Service",
+        "description": "Document lead qualification evidence against your team's criteria.",
+        "image": "/service-overview/6ac363b7d70e.webp"
+      },
+      {
+        "path": "/services/outbound-lead-generation",
+        "title": "Outbound Lead Generation Support for Targeted Prospecting Campaigns",
+        "description": "Prepare targeted prospect lists and coordinate approved outreach.",
+        "image": "/service-overview/243f79cec741.webp"
+      },
+      {
+        "path": "/services/cold-calling-service",
+        "title": "Outsourced Cold Calling and Prospecting Support Services",
+        "description": "Coordinate approved prospecting calls, response logs and follow-up.",
+        "image": "/service-overview/46ca8af6a5b4.webp"
+      },
+      {
+        "path": "/services/cold-calling-script-development",
+        "title": "Custom Cold Calling Script and Methodology",
+        "description": "Prepare script drafts and approved talking points for sales review.",
+        "image": "/service-overview/b54c7dbeefe8.webp"
+      },
+      {
+        "path": "/services/outbound-campaign-support",
+        "title": "Outbound Campaign Support",
+        "description": "Maintain campaign setup, list-loading records and outreach activity.",
+        "image": "/service-overview/0a46f481c15b.webp"
+      },
+      {
+        "path": "/services/inbound-lead-follow-up-virtual-assistant",
+        "title": "Inbound Lead Follow-Up Support for B2B Sales Teams",
+        "description": "Track inbound inquiries and route timely approved follow-up.",
+        "image": "/service-overview/d814bcefa8b8.webp"
+      },
+      {
+        "path": "/services/outsourced-lead-nurture-campaign-administration",
+        "title": "Outsourced B2B Lead Nurture Campaign Administration",
+        "description": "Maintain nurture schedules, approved messages and response records.",
+        "image": "/service-overview/e33f667679f3.webp"
+      },
+      {
+        "path": "/services/meeting-coordination",
+        "title": "Meeting coordination",
+        "description": "Coordinate prospect booking, confirmations and meeting handoffs.",
+        "image": "/service-overview/2a68dab426ca.webp"
+      }
+    ]
+  },
+  {
+    "name": "Operations & reporting",
+    "items": [
+      {
+        "path": "/services/crm-hygiene",
+        "title": "CRM hygiene",
+        "description": "Review required CRM fields and flag missing or inconsistent records.",
+        "image": "/service-overview/a31457e3b65b.webp"
+      },
+      {
+        "path": "/services/campaign-strategy-and-reporting",
+        "title": "Dedicated Account Strategist and Campaign Reporting",
+        "description": "Compile campaign records and reporting inputs for leadership review.",
+        "image": "/service-overview/9a0ee8012867.webp"
+      },
+      {
+        "path": "/services/sales-reporting-packs",
+        "title": "Sales Reporting Packs",
+        "description": "Prepare pipeline reports using agreed fields and status definitions.",
+        "image": "/service-overview/6df345c316ef.webp"
+      },
+      {
+        "path": "/services/sales-sop-documentation",
+        "title": "Sales SOP Upkeep & Process Documentation",
+        "description": "Document recurring sales procedures and flag outdated instructions.",
+        "image": "/service-overview/5909d5485610.webp"
+      },
+      {
+        "path": "/services/sequence-quality-review",
+        "title": "Sequence quality review",
+        "description": "Review approved outreach sequences and track quality exceptions.",
+        "image": "/service-overview/4ebebf51ee32.webp"
+      },
+      {
+        "path": "/services/outsourced-crm-workflow-documentation-services",
+        "title": "CRM Workflow Documentation Service for Sales Development Teams",
+        "description": "Map current CRM procedures and maintain approved workflow documentation.",
+        "image": "/service-overview/3e10cd526c1f.webp"
+      },
+      {
+        "path": "/services/sales-reporting-automation-service",
+        "title": "Sales Development Reporting and Dashboard Setup",
+        "description": "Prepare reporting dashboards using defined activity and pipeline metrics.",
+        "image": "/service-overview/21f9374825b5.webp"
+      },
+      {
+        "path": "/services/outsourced-sales-onboarding-administration-services",
+        "title": "Outsourced Sales Onboarding Administration for New SDRs",
+        "description": "Coordinate approved tool access, checklists and new SDR handoffs.",
+        "image": "/service-overview/0da51b53dd37.webp"
+      }
+    ]
+  }
+]

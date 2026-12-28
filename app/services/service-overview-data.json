@@ -1,0 +1,75 @@
+{
+  "heading": "Give pipeline work a clear next step.",
+  "intro": "Coordinate prospect research, outreach operations, CRM updates and meeting handoffs using approved criteria and visible review checkpoints.",
+  "directory": "Sales development support services",
+  "dirIntro": "Find the recurring work your team needs to assign within a clear scope.",
+  "scopeTitle": "A controlled sales handoff",
+  "scopeIntro": "Agree on the required records, expected results, access arrangements and named reviewer before assigning work.",
+  "scope": [
+    [
+      "Targeting research, qualified source records and approved outreach preparation",
+      "Define the source material, approved tasks and expected record of completion."
+    ],
+    [
+      "Meeting coordination, CRM hygiene and sales reporting",
+      "Maintain agreed records, coordinate follow-up and route exceptions to the responsible owner."
+    ],
+    [
+      "Decisions and approvals",
+      "Qualification judgment, sales strategy, commercial terms, pricing, compliance decisions and customer commitments remain with authorized sales leaders."
+    ]
+  ],
+  "workflow": [
+    [
+      "Define the assignment",
+      "Start with a prospect research or follow-up queue. Agree on workload, priorities and expected output."
+    ],
+    [
+      "Match relevant skills",
+      "Discuss the systems, experience and coverage required for a manageable role."
+    ],
+    [
+      "Set up the handoff",
+      "Confirm approved CRM tools, targeting criteria and outreach instructions. Use a representative assignment to establish the review standard."
+    ],
+    [
+      "Review and refine",
+      "With your named owner, review list quality, outreach records and unresolved next steps before expanding the scope."
+    ]
+  ],
+  "faqIntro": "Clarify the work, access arrangements and responsibilities before starting.",
+  "faq": [
+    [
+      "Can we begin with a prospect research or follow-up queue?",
+      "Yes. Agree on the task, expected output and review owner before adding related responsibilities."
+    ],
+    [
+      "Can the assistant work in our existing systems?",
+      "Discuss approved CRM tools, targeting criteria and outreach instructions during scoping. Your team controls permissions and training."
+    ],
+    [
+      "Who approves the completed work?",
+      "Qualification judgment, sales strategy, commercial terms, pricing, compliance decisions and customer commitments remain with authorized sales leaders."
+    ],
+    [
+      "What should we prepare for the first consultation?",
+      "Bring a redacted example, workload expectations and review criteria. Discuss how to review list quality, outreach records and unresolved next steps."
+    ]
+  ],
+  "close": [
+    "Discuss the work you need to hand over.",
+    "Share the recurring tasks, systems, coverage needs and review process. We can help define a useful starting assignment."
+  ],
+  "ctaLabel": "Book a Free Consultation",
+  "heroLabel": "Contact us",
+  "heroId": "",
+  "ctaId": "",
+  "scopeCtaId": "",
+  "directoryId": "",
+  "hero": {
+    "src": "/service-overview/hero.webp",
+    "alt": "Professionals reviewing workflow notes and shared sales materials",
+    "width": 1320,
+    "height": 880
+  }
+}
