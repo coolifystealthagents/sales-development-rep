@@ -3,7 +3,7 @@
 Policy: plain-language-humanizer-2026-12-08
 Skill commit: a32f24407364c74c812b43c15926d638bee1e072
 Input: publishing/humanizer/sales-prospecting-tools.before.md (32,962 bytes)
-Output: publishing/humanizer/sales-prospecting-tools.reviewed.md (30,856 bytes, 5,672 total words)
+Output: publishing/humanizer/sales-prospecting-tools.reviewed.md (40,033 bytes, 6,902 total words; 6,145 Humanizer prose words after the 2026-12-31 revision pass)
 
 ## Passes
 
@@ -14,3 +14,11 @@ Output: publishing/humanizer/sales-prospecting-tools.reviewed.md (30,856 bytes, 
 ## Packaging repair note (final_fix)
 
 The structured article file `lib/december30-blog.ts` was checked against the blog renderer before the build handoff. Three formatting fixes kept the reviewed words and all facts unchanged: the 16 comparison-chart lines were joined into one newline-delimited Markdown table block so the renderer builds one real table; the seven "main types" bullets became separate two-sentence paragraphs without Markdown dash markers; and the "Common link mistakes" paragraph that ran to four sentences was split into two two-sentence paragraphs. The same split was applied to this reviewed Markdown source, and `final_sha256` was regenerated to `d770e15c53cab8fe1421702363a8da6d88c6962d5a4accc8dd508708d2c8dc09`.
+
+## Revision pass after independent review (2026-12-31 01:40 UTC)
+
+The independent review asked for a confirmed word count with real margin in the 4,900-7,400 range and for each offer, price, trial, and product claim to carry its own first-party citation in the rendered text. The full manuscript and this reviewed Markdown source were revised together.
+
+1. Word count confirmed and widened: added plain-language guidance paragraphs across the overview, feature, tool-intro, and checklist sections. Humanizer prose metrics now report 6,145 words, 631 sentences, average 9.74 words per sentence, estimated grade 2.53, and zero sentences over 25 words. The visible article text including headings and the comparison table is about 6,752 words. Every body paragraph in the structured article stays at two or three sentences, and no em or en dashes were added.
+2. Claims anchored to first-party destinations: each vendor claim sentence now links directly to the verified vendor page in the same sentence instead of relying on an earlier sentence in the paragraph. For example, the 240M contacts and 30M firms claim now links to https://www.apollo.io/pricing in that sentence; step plans, sequence optimization, parallel dialer, and waterfall data fill link to https://www.apollo.io/product; and the same pattern is applied to LinkedIn Sales Navigator, Hunter, HubSpot Sales Hub, ZoomInfo, Outreach, Salesloft, lemlist, Instantly, Pipedrive, Clay, Lusha, Cognism, and Close. Every row of the 14-tool comparison chart now links its tool name to the same verified vendor page. The declared source label now notes that the guide uses the Apollo pricing page plus vendor pages linked in each tool note.
+3. Facts and structure preserved: the H1, all five sheet H2 outline headings, all H3 headings, the FAQ heading and ten FAQ questions, exact metadata, the inline /contact-us handoff link, and all fifteen vendor URLs remain unchanged. The comparison chart remains one 16-line Markdown table with five columns and fourteen tools. The original before.md input was kept unchanged at SHA-256 c25c73248a45366e71abc178088da9ecf8e83e332ebbcf75bbb0919cecbb26a5; revised reviewed.md SHA-256 and final_sha256 are 6c7f854704fc91e8110d686da4c9fd7375d7e0753088f8467e902aed8fc2a6b5.
